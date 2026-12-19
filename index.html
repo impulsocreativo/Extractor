@@ -238,26 +238,7 @@ $843.90</div></td><td class="num">843.90</td><td class="num">0.00</td><td class=
   </details>
 </div>
 
-<div class="scrim" id="popCoca" hidden role="dialog" aria-modal="true" aria-labelledby="cocaTitulo">
-  <div class="coca">
-    <svg class="lata" viewBox="0 0 80 130" aria-hidden="true">
-      <defs><linearGradient id="lataBrillo" x1="0" x2="1"><stop offset="0" stop-color="#2b2b2e"/><stop offset=".35" stop-color="#55555b"/><stop offset=".6" stop-color="#1c1c1f"/><stop offset="1" stop-color="#0d0d0f"/></linearGradient></defs>
-      <rect x="10" y="12" width="60" height="108" rx="12" fill="url(#lataBrillo)"/>
-      <rect x="14" y="6" width="52" height="10" rx="4" fill="#b8bcc4"/>
-      <rect x="10" y="48" width="60" height="26" fill="#e8202a"/>
-      <text x="40" y="66" text-anchor="middle" font-family="-apple-system, system-ui, sans-serif" font-weight="800" font-size="14" fill="#ffffff" letter-spacing="1">ZERO</text>
-      <circle cx="58" cy="30" r="2.4" fill="#ffffff" opacity=".55"/><circle cx="22" cy="96" r="1.8" fill="#ffffff" opacity=".4"/><circle cx="54" cy="104" r="1.4" fill="#ffffff" opacity=".45"/>
-    </svg>
-    <h2 id="cocaTitulo">Me debes una <span>coca zero</span>, amor.</h2>
-    <p>Tu CSV ya está listo.</p>
-    <div class="actions"><button class="primary" id="btnCoca" type="button">Va, te la debo</button></div>
-  </div>
-</div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js"></script>
-<script>
 /* ===== Lógica de extracción (sin interfaz). Todo corre en el navegador. ===== */
 const COLUMNAS = ["Fecha", "Folio", "Proveedor", "Concepto", "Subtotal", "Impuestos", "Total", "RFC Emisor", "Archivo"];
 
